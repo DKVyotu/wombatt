@@ -1,0 +1,77 @@
+.section-home {
+    width: 100%;
+    background-color: #07090d;
+    display: flex;
+    justify-content: center;
+}
+
+.home {
+    height: 92vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+.home-text-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    max-width: 600px;
+}
+.home-text-top {
+    border: solid 1px #0085ec;
+    border-radius: 15px;
+    padding: 5px 10px;
+    width: fit-content;
+    font-size: 14px;
+    color: #0085ec;
+    margin-bottom: 20px;
+}
+.home-text-primary {
+    font-size: 60px;
+    font-weight: bold;
+    color: #00bcfe;
+    text-align: start;
+    text-shadow: 0px 0px 100px #00bcfe;
+}
+.home-text-secondary {
+    font-size: 18px;
+    color: gray;
+    margin-top: 20px;
+    text-align: start;
+}
+.home-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+.home-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20%;
+}
+.home-text-number {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0098f1;
+}
+.home-text-help {
+    font-size: 14px;
+    color: gray;
+}
+.img-home {
+    width: 600px;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0px 50px #003c52;
+    margin-left: 50px;
+}
+.img-home:hover {
+    box-shadow: 0 0px 50px #004a65;
+    transition: all 1s ease;
+}
