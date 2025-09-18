@@ -17,7 +17,7 @@ const technology = () => {
                     </h4>
                 </div>
                 <div className="technology-cards-container">
-                    <div className="technology-card">
+                    <div className="technology-card card">
                         <div>
                             <PiMicrophone />
                         </div>
@@ -33,7 +33,7 @@ const technology = () => {
                             <li>Background noise filtering</li>
                         </ul>
                     </div>
-                    <div className="technology-card">
+                    <div className="technology-card card">
                         <div>
                             <LuBrain />
                         </div>
@@ -49,7 +49,7 @@ const technology = () => {
                             <li>Individual calibration</li>
                         </ul>
                     </div>
-                    <div className="technology-card">
+                    <div className="technology-card card">
                         <div>
                             <LuShield />
                         </div>

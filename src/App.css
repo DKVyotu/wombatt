@@ -15,7 +15,7 @@
     color: black;
 }
 .btn-secondary {
-    background-color: black ;
+    background-color: black;
     color: white;
     border: none;
     padding: 10px 20px;
@@ -26,8 +26,27 @@
 }
 .btn-secondary:hover {
     background-color: #2b2b2b;
- 
 }
 
-
- 
+.card { 
+    height: fit-content;
+    border: 1px solid #0086ec16;
+    border-radius: 10px;
+    background-color: #0e111606;
+    gap: 16px;
+    display: flex;
+    flex-direction: column; 
+    padding: 32px;
+}
+.card:hover {
+    box-shadow: 0px 0px 20px #0086ec40;
+    transform: translateY(-5px);
+    transition: all 0.5s;
+    
+}
+.card:not(:hover) {
+    transition: all 0.5s;
+    div {
+        transition: all 0.5s;
+    }
+}

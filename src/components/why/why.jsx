@@ -19,7 +19,7 @@ const why = () => {
                     </h4>
                 </div>
                 <div className="why-cards-container">
-                    <div className="why-card">
+                    <div className="why-card card">
                         <div>
                             <i class="bi bi-clock color-azul"></i>
                         </div>
@@ -29,7 +29,7 @@ const why = () => {
                             to manage fatigue before it becomes a risk.
                         </p>
                     </div>
-                    <div className="why-card">
+                    <div className="why-card card">
                         <div>
                             <i className="bi bi-phone color-verde"></i>
                         </div>
@@ -39,7 +39,7 @@ const why = () => {
                             device. No hardware installation/maintenance needed.
                         </p>
                     </div>
-                    <div className="why-card">
+                    <div className="why-card card">
                         <div>
                             <i class="bi bi-bullseye  color-amarillo"></i>
                         </div>

@@ -42,7 +42,7 @@ const Home = () => {
 
                     <img
                         className="img-home"
-                        src="/public/hero-image.jpg"
+                        src="/public/hero-image3.png"
                         alt="Hombre trabajando"
                     />
                 </div>

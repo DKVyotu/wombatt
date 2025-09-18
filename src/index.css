@@ -3,7 +3,10 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Inter', sans-serif;
-    line-height: 1.6;
+    line-height: 1.6; 
+}
+body {
+    background-color: var(--color-background); 
 }
 :root {
     /*     --color-principal: #2693e6;
@@ -18,6 +21,7 @@
     --color-principal: #2693e6;
     --color-secundario: #98a4b3;
     --color-azul: #00bfff;
+    --color-azul-transparente: #00bfff1e;
     --color-background: #070c11;
-    --color-navdark: #07090d;
+    --color-navdark: rgba(10, 20, 30, 0.7);
 }
