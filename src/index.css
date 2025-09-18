@@ -6,7 +6,18 @@
     line-height: 1.6;
 }
 :root {
+    /*     --color-principal: #2693e6;
+    --color-secundario: #98a4b3;
+    --color-azul: #00bfff;
+    --color-background: #F8FAFC;
+    --color-navdark: #F8FAFC;
+    --color-tex-blanco : #000000;
+    --color-card-fondo: #0e111606; // observar */
+
+    --color-tex-blanco: #ffffff;
     --color-principal: #2693e6;
     --color-secundario: #98a4b3;
     --color-azul: #00bfff;
+    --color-background: #070c11;
+    --color-navdark: #07090d;
 }
