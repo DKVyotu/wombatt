@@ -1,14 +1,18 @@
 .navbar {
     width: 100%;
-    background-color: #07090D;
+    background-color: #07090d;
     display: flex;
     justify-content: center;
     border-bottom: solid 1px rgba(128, 128, 128, 0.241);
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 .nav {
     display: flex;
     justify-content: space-between;
-    align-items: center; 
+    align-items: center;
     height: 8vh;
     color: white;
     padding: 0 20px;
@@ -22,13 +26,13 @@
     display: flex;
     gap: 32px;
 }
-.nav-right{
+.nav-right {
     display: flex;
     align-items: center;
     gap: 15px;
 }
-.dark-mode-toggle {  
+.dark-mode-toggle {
     color: white;
     cursor: pointer;
-    font-size: 18px; 
+    font-size: 18px;
 }
