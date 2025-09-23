@@ -4,6 +4,8 @@ import Home from './components/Home/Home.jsx'
 import Why from './components/why/why.jsx'
 import Technology from './components/technology/technology.jsx'
 import AboutUs from './components/aboutUs/aboutUs.jsx'
+import ProfDawson from './components/profDawson/profDawson.jsx'
+import FAQ from './components/faq/faq.jsx'
 import Footer from './components/Footer/Footer.jsx'
 
 import './App.css'
@@ -16,6 +18,9 @@ function App() {
             <Why />
             <Technology />
             <AboutUs />
+            <ProfDawson />
+
+            <FAQ />
             <Footer />
         </>
     )

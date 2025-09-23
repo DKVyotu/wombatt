@@ -1,0 +1,82 @@
+.section-faq {
+    width: 100%;
+    background-color: var(--color-background);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.faq {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    h2 {
+        text-align: center;
+        font-size: 32px;
+        color: var(--color-tex-blanco);
+    }
+    p {
+        text-align: center;
+        font-size: 16px;
+        color: var(--color-secundario);
+    }
+}
+.faq-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+}
+.faq-card {
+    gap: 0px !important;
+    padding: 0px !important;
+    display: flex;
+    justify-content: space-between;
+    summary {
+        display: flex;
+        justify-content: space-between;
+        padding: 32px;
+        list-style: none;
+        cursor: pointer;
+        p,
+        i {
+            color: var(--color-tex-blanco);
+            font-weight: 600;
+        }
+    }
+    ul {
+        padding-left: 80px;
+        padding-right: 40px;
+        padding-bottom: 20px;
+    }
+    li {
+        padding-bottom: 10px;
+        color: var(--color-secundario);
+    }
+    .sub-li{
+        color: var(--color-secundario);
+        padding-left: 30px;
+        display: flex;  
+        i {
+            padding-right: 10px;
+        }
+        p {
+            text-align: left;
+        }
+    }
+}
+
+.red {
+    color: #ff4d4d;
+    font-weight: 700;
+}
+.orange {
+    color: #ffa500;
+    font-weight: 700;
+}
+.green {
+    color: #4caf50;
+    font-weight: 700;
+}
