@@ -81,6 +81,7 @@ textarea {
     margin: 8px 0;
     border: 1px solid var(--color-azul-transparente);
     background-color: var(--color-navdark);
+    color: var(--color-secundario);
     border-radius: 4px;
     box-sizing: border-box;
     font-size: 16px;
@@ -89,4 +90,16 @@ input:focus,
 textarea:focus {
     border: 1px solid var(--color-azul);
     outline: none;
+}
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: var(--color-secundario);
+}
+
+a:hover{ 
+    color: var(--color-azul);
 }
