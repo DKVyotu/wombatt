@@ -21,7 +21,7 @@ const Home = () => {
                                 Get Started <i className="bi bi-arrow-right-short"></i>
                             </button>
                             <button className="btn-secondary">
-                                <i class="bi bi-play"></i> Watch Demo
+                                <i className="bi bi-play"></i> Watch Demo
                             </button>
                         </div>
                         <div className="home-stats">
@@ -46,7 +46,7 @@ const Home = () => {
                         alt="Hombre trabajando"
                     />
                 </div>
-                <div className="scroll-down"><i class="bi bi-arrow-down"></i></div>
+                <div className="scroll-down"><i className="bi bi-arrow-down"></i></div>
             </div>
         </section>
     )

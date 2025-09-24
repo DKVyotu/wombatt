@@ -17,7 +17,7 @@ const aboutUs = () => {
                     <div className="aboutUs-card card">
                         <div className="aboutUs-header">
                             <div className="icon-location">
-                                <i class="bi bi-geo-alt"></i>
+                                <i className="bi bi-geo-alt"></i>
                             </div>
                             <div>
                                 <h6>Our Origin</h6>
@@ -53,12 +53,12 @@ const aboutUs = () => {
                     <div className="aboutUs-stats">
                         <div className="aboutUs-first">
                             <div>
-                                <i class="bi bi-calendar4"></i>
+                                <i className="bi bi-calendar4"></i>
                             </div>
                             <h6>Company Timeline</h6>
                         </div>
                         <div className="aboutUs-secondary">
-                            <i class="bi bi-arrow-90deg-down"></i>
+                            <i className="bi bi-arrow-90deg-down"></i>
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2000</div>
                                 <p>
@@ -68,21 +68,21 @@ const aboutUs = () => {
                             </div>
                         </div>
                         <div className="aboutUs-secondary">
-                            <i class="bi bi-arrow-90deg-down"></i>
+                            <i className="bi bi-arrow-90deg-down"></i>
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2009</div>
                                 <p>Joined European Space Agency's Business Incubation Centre</p>
                             </div>
                         </div>
                         <div className="aboutUs-secondary">
-                            <i class="bi bi-arrow-90deg-down"></i>
+                            <i className="bi bi-arrow-90deg-down"></i>
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2015</div>
                                 <p>Developed patented EMDP technology for remote monitoring</p>
                             </div>
                         </div>
                         <div className="aboutUs-secondary">
-                            <i class="bi bi-arrow-90deg-down"></i>
+                            <i className="bi bi-arrow-90deg-down"></i>
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2023</div>
                                 <p>

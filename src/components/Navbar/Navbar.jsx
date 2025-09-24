@@ -15,8 +15,8 @@ const Navbar = () => {
                 </div>
                 <div className='nav-right'>
                     <div className="dark-mode-toggle ">
-                        <i class="bi bi-brightness-high"></i>
-                        {/* <i class="bi bi-moon"></i> */}
+                        <i className="bi bi-brightness-high"></i>
+                        {/* <i className="bi bi-moon"></i> */}
                     </div>
                     <button className="btn-primary">Try Demo</button>
                 </div>

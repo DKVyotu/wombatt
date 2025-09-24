@@ -21,7 +21,7 @@ const why = () => {
                 <div className="why-cards-container">
                     <div className="why-card card">
                         <div>
-                            <i class="bi bi-clock color-azul"></i>
+                            <i className="bi bi-clock color-azul"></i>
                         </div>
                         <h5 className="why-card-title">Predictive</h5>
                         <p className="why-card-text">
@@ -41,7 +41,7 @@ const why = () => {
                     </div>
                     <div className="why-card card">
                         <div>
-                            <i class="bi bi-bullseye  color-amarillo"></i>
+                            <i className="bi bi-bullseye  color-amarillo"></i>
                         </div>
                         <h5 className="why-card-title">High Accuracy</h5>
                         <p className="why-card-text">

@@ -15,7 +15,7 @@ const faq = () => {
                     <details className="faq-card card">
                         <summary>
                             <p>Why does it needs three recordings per day/shift?</p>
-                            <i class="bi bi-chevron-compact-right"></i>
+                            <i className="bi bi-chevron-compact-right"></i>
                         </summary>
                         <ul>
                             <li>
@@ -48,7 +48,7 @@ const faq = () => {
                     <details className="faq-card card">
                         <summary>
                             <p>What happens if I make more than 3 recordings per day/shift?</p>
-                            <i class="bi bi-chevron-compact-right"></i>
+                            <i className="bi bi-chevron-compact-right"></i>
                         </summary>
                         <ul>
                             <li>
@@ -76,7 +76,7 @@ const faq = () => {
                     <details className="faq-card card">
                         <summary>
                             <p>What happens if I make more than 3 recordings per day/shift?</p>
-                            <i class="bi bi-chevron-compact-right"></i>
+                            <i className="bi bi-chevron-compact-right"></i>
                         </summary>
                         <ul>
                             <li>
@@ -107,7 +107,7 @@ const faq = () => {
                                 Why is the system giving me HIGH RISK results if I'm not feeling
                                 sleepy?
                             </p>
-                            <i class="bi bi-chevron-compact-right"></i>
+                            <i className="bi bi-chevron-compact-right"></i>
                         </summary>
                         <ul>
                             <li>
@@ -140,7 +140,7 @@ const faq = () => {
                     <details className="faq-card card">
                         <summary>
                             <p>What kind of information could I obtain from the system?</p>
-                            <i class="bi bi-chevron-compact-right"></i>
+                            <i className="bi bi-chevron-compact-right"></i>
                         </summary>
                         <ul>
                             <li>
@@ -149,32 +149,32 @@ const faq = () => {
                                 user.
                             </li>
                             <ul className="sub-li">
-                                <i class="bi bi-arrow-right-short"></i>
+                                <i className="bi bi-arrow-right-short"></i>
                                 <p>
                                     <strong>Direct APP result of voice analysis</strong>, returned as a result of the
                                     sample sent to the system for fatigue risk preddiction.
                                 </p>
                             </ul>
                             <ul className="sub-li">
-                                <i class="bi bi-arrow-right-short"></i>
+                                <i className="bi bi-arrow-right-short"></i>
                                 <p><strong>Email alerts</strong>, sent to the supervisors and app-users emails.</p>
                             </ul>
                             <ul className="sub-li">
-                                <i class="bi bi-arrow-right-short"></i>
+                                <i className="bi bi-arrow-right-short"></i>
                                 <p>
                                     <strong>Failed voice analysis</strong>, sent to the supervisors emails for
                                     further intervention and user training.
                                 </p>
                             </ul>
                             <ul className="sub-li">
-                                <i class="bi bi-arrow-right-short"></i>
+                                <i className="bi bi-arrow-right-short"></i>
                                 <p>
                                     <strong>In-app notifications</strong>, sent through Google's FCM service. <strong>Prior
                                     supervisor registration is required.</strong>
                                 </p>
                             </ul>
                             <ul className="sub-li">
-                                <i class="bi bi-arrow-right-short"></i>
+                                <i className="bi bi-arrow-right-short"></i>
                                 <p>
                                     <strong>PUSH notifications to external systems</strong>, notification
                                     configuration and development of endpoints in the external
