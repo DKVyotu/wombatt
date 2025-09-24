@@ -5,9 +5,7 @@
     font-family: 'Inter', sans-serif;
     line-height: 1.6;
 }
-body {
-    background-color: var(--color-background);
-}
+
 /* :root {
     --color-principal: #2693e6;
     --color-secundario: #98a4b3;

@@ -11,7 +11,7 @@ const Home = () => {
                         <p className="home-text-top">🚀 Smart Fatigue Prediction System</p>
                         <h1 className="home-text-primary">
                             Predicting Fatigue with <br /> Advanced Voice Analysis
-                        </h1>
+                        </h1    >
                         <p className="home-text-secondary">
                             Providing Fatigue Risk Management Solutions to companies worldwide by
                             predicting fatigue ahead of time

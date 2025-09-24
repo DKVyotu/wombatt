@@ -106,7 +106,7 @@
     display: flex;
     justify-content: space-between;
     margin-top: 40px;
-    gap: 20%;
+    gap: 10%;
 }
 .home-text-number {
     font-size: 20px;
@@ -116,4 +116,100 @@
 .home-text-help {
     font-size: 14px;
     color: gray;
+}
+
+@media (max-width: 900px) {
+    .scroll-down {
+        display: none;
+    }
+
+    .section-home {
+        padding-top: 0px;
+    }
+    .home-text-primary {
+        font-size: 40px;
+        text-align: center;
+    }
+    .home-text-top {
+        scale: 0.75;
+        .home-text-secondary {
+            text-align: center;
+            font-size: 16px;
+        }
+    }
+    .home-buttons {
+        flex-direction: column;
+        align-items: center;
+        button {
+            width: 200px;
+            height: 50px;
+            font-size: 16px;
+            padding: 10px;
+        }
+    }
+}
+@media (max-width: 750px) {
+    .section-home {
+        padding-top: 50px;
+    }
+    .home {
+        flex-direction: column;
+        height: fit-content;
+        gap: 40px;
+    }
+    .home-text-info {
+        width: 100%;
+        max-width: none;
+        padding: 0 20px;
+        align-items: start;
+    }
+    .img-home {
+        width: 100%;
+        height: fit-content;
+    }
+    .home-text-top {
+        display: none;
+    }
+    .home-buttons {
+        width: 100%;
+        justify-content: space-around;
+        flex-direction: row;
+    }
+    .home-stats {
+        width: 100%;
+    }
+}
+@media (max-width: 500px) {
+    .home-buttons {
+        button {
+            width: 150px;
+            height: 40px;
+            font-size: 14px;
+            padding: 8px;
+        }
+    }
+}
+
+@media (max-width: 400px) {
+    .home-buttons {
+        flex-direction: column;
+        button {
+            width: 100%;
+            height: 40px;
+            font-size: 14px;
+            padding: 8px;
+        }
+    }
+}
+
+@media (max-width: 360px) {
+    .home {
+        padding-top: 50px;
+    }
+}
+
+@media (max-width: 350px) {
+    .cn2 {
+        padding-top: 150px;
+    }
 }

@@ -1,6 +1,10 @@
+body {
+    background-color: var(--color-background);
+}
 .content {
     width: 1200px;
 }
+
 .btn-primary {
     background-color: #00a5f6;
     font-weight: 600;
@@ -104,3 +108,10 @@ a:hover{
     color: var(--color-azul);
 }
 
+
+@media (max-width: 1200px) {
+    .content {
+        width: 100%;
+    }
+    
+}
