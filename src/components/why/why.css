@@ -115,3 +115,41 @@
         margin-left: 10px;
     }
 }
+@media (max-width: 800px) {
+    .why-text {
+        max-width: 90%;
+    }
+    .why-cards-container {
+        gap: 20px;
+    }
+    .why-card {
+        max-width: 45%;
+    }   
+}
+@media (max-width: 600px) {
+    .why-card {
+        max-width: 90%;
+    }   
+}
+
+@media (max-width: 450px) {
+    .why-title {
+        font-size: 28px;
+    }
+    .why-text {
+        font-size: 16px;
+        max-width: 80%;
+    }
+    .why-learn-more {
+        flex-direction: column; 
+        padding: 10px;
+        a, p {
+            margin: 0;
+            text-align: center;
+            font-size: 14px;
+        }
+        div {
+            display: none;
+        }
+    }
+}

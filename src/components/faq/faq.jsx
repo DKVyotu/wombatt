@@ -5,8 +5,8 @@ const faq = () => {
     return (
         <section className="section-faq">
             <div className="content faq">
-                <h2>Frequently Asked Questions</h2>
-                <p>
+                <h2 className='faq-title'>Frequently Asked Questions</h2>
+                <p className='faq-subtitle'>
                     Get answers to common questions about our voice-based fatigue prediction
                     technology.
                 </p>
@@ -14,7 +14,7 @@ const faq = () => {
                 <div className="faq-card-container">
                     <details className="faq-card card">
                         <summary>
-                            <p>Why does it needs three recordings per day/shift?</p>
+                            <p >Why does it needs three recordings per day/shift?</p>
                             <i className="bi bi-chevron-compact-right"></i>
                         </summary>
                         <ul>

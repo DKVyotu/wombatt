@@ -1,6 +1,5 @@
 .section-technology {
-    width: 100%;
-    padding: 100px 0px;
+    width: 100%; 
     background-color: var(--color-background);
     color: white;
 
@@ -13,7 +12,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 64px;
+    gap: 64px; 
 }
 .technology-info {
     display: flex;
@@ -44,7 +43,7 @@
     flex-wrap: wrap;
 }
 .technology-card {
-    max-width: 30%;
+    width: 30%;
     align-items: start;
     div {
         width: 64px;
@@ -85,4 +84,31 @@
 .technology-card-text {
     font-size: 16px;
     color: var(--color-secundario);
+}
+@media (max-width: 800px) {
+    .technology-text {
+        max-width: 90%;
+    }
+    .technology-cards-container { 
+        align-items: start;
+        gap: 20px;
+    }
+    .technology-card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .technology-card {
+        width: 90%;
+    }   
+}
+@media (max-width: 450px) {
+    .technology-title {
+        font-size: 28px;
+    }
+    .technology-text {
+        font-size: 16px;
+        max-width: 80%;
+    } 
 }

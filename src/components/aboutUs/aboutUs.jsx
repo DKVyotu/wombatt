@@ -6,8 +6,8 @@ const aboutUs = () => {
         <section className="section-aboutUs">
             <div className="content aboutUs ">
                 <div className="aboutUs-info">
-                    <h2>About Us</h2>
-                    <p>
+                    <h2 className='aboutUs-title'>About Us</h2>
+                    <p className='aboutUs-text'>
                         Founded in Adelaide, Australia in 2000, WOMBATT Fatigue Management
                         originated as a spinout from the University of South Australia's Institute
                         for Telecommunications Research.
@@ -57,8 +57,7 @@ const aboutUs = () => {
                             </div>
                             <h6>Company Timeline</h6>
                         </div>
-                        <div className="aboutUs-secondary">
-                            <i className="bi bi-arrow-90deg-down"></i>
+                        <div className="aboutUs-secondary"> 
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2000</div>
                                 <p>
@@ -66,29 +65,30 @@ const aboutUs = () => {
                                     spinout
                                 </p>
                             </div>
+                            <div className='aboutUs-arrow'> </div>
                         </div>
-                        <div className="aboutUs-secondary">
-                            <i className="bi bi-arrow-90deg-down"></i>
+                        <div className="aboutUs-secondary"> 
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2009</div>
                                 <p>Joined European Space Agency's Business Incubation Centre</p>
                             </div>
+                            <div className='aboutUs-arrow'> </div>
                         </div>
-                        <div className="aboutUs-secondary">
-                            <i className="bi bi-arrow-90deg-down"></i>
+                        <div className="aboutUs-secondary"> 
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2015</div>
                                 <p>Developed patented EMDP technology for remote monitoring</p>
                             </div>
+                            <div className='aboutUs-arrow'> </div>
                         </div>
-                        <div className="aboutUs-secondary">
-                            <i className="bi bi-arrow-90deg-down"></i>
+                        <div className="aboutUs-secondary"> 
                             <div className="aboutUs-stat card">
                                 <div className="aboutUs-year">2023</div>
                                 <p>
                                     Launched advanced voice analysis system for fatigue prediction
                                 </p>
                             </div>
+                            <i class="bi bi-caret-down-fill"></i>
                         </div>
                     </div>
                 </div>

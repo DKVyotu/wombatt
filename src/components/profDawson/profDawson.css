@@ -32,3 +32,27 @@
     transform: none;
     transition: none
 }
+
+
+@media (max-width: 1000px) {
+    .profDawson-title{
+        font-size: 26px;
+    }
+    .profDawson-card {
+        max-width: 95%;
+    }
+}
+@media (max-width: 650px) {
+    .profDawson-title{
+        text-align: center;
+        width: 90%;
+        font-size: 22px;
+    }
+}
+@media (max-width: 400px) {
+    .profDawson-title{
+        text-align: center;
+        width: 70%;
+        font-size: 22px;
+    }
+}

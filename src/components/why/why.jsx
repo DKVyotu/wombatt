@@ -7,7 +7,7 @@ const why = () => {
         <section className="section-why">
             <div className="content why">
                 <div className="why-info">
-                    <h2 className="why-title">Why WOMBATT-VOZ?</h2>
+                    <h2 className="why-title">Why WOMBATT-VOZ?</h2> 
                     <h4 className="why-text">
                         The system uses advanced voice analysis technology to predict fatigue up to
                         five hours in advance. By monitoring subtle changes in speech patterns, the

@@ -107,7 +107,7 @@ a{
 a:hover{ 
     color: var(--color-azul);
 }
-
+ 
 
 @media (max-width: 1200px) {
     .content {

@@ -14,7 +14,7 @@ const contacUs = () => {
                 </p>
                 <div className="contactus-container">
                     <div className="contactus-info">
-                        <h4>Let's Discuss Your Safety Needs</h4>
+                        <h4 className='contactus-info-title'>Let's Discuss Your Safety Needs</h4>
                         <p className="contactus-info-text">
                             Our fatigue management experts are ready to help you implement
                             AI-powered voice analysis technology in your workplace. Reach out to

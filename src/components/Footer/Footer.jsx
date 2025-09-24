@@ -4,7 +4,7 @@ import './footer.css'
 const Footer = () => {
     return (
         <footer className="footer-section">
-            <section className="content section-footer">
+            <section className="content section-footer"> 
                 {/* <div className="footer-top">
                     <div className="secction-footer">
                         <h5>WOMBATT</h5>
@@ -58,7 +58,7 @@ const Footer = () => {
                     }}
                 >
                     <p>© 2025 WOMBATT. All rights reserved.</p>
-                    <div>
+                    <div className='footer-links'>
                         <a href="https://www.wombatt.com/privacy-policy">Privacy Policy</a>
                         <a href="https://www.wombatt.com/terms-of-service">Terms of Service</a>
                     </div>

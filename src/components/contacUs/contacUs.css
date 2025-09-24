@@ -32,18 +32,17 @@
     display: flex;
     gap: 4%;
     padding-left: 3%;
-    padding-right: 3%; 
-    h4 {
-        font-size: 24px;
-        color: var(--color-tex-blanco);
-        padding-bottom: 14px;
-    }
-
-    .contactus-info-text {
-        font-size: 16px;
-        color: var(--color-secundario);
-        line-height: 28px;
-    }
+    padding-right: 3%;
+}
+.contactus-info-title {
+    font-size: 24px;
+    color: var(--color-tex-blanco);
+    padding-bottom: 14px;
+}
+.contactus-info-text {
+    font-size: 16px;
+    color: var(--color-secundario);
+    line-height: 28px;
 }
 
 .contactus-info {
@@ -51,8 +50,8 @@
     flex-direction: column;
     width: 100%;
     gap: 16px;
-    
-    .card-info{
+
+    .card-info {
         flex-direction: row;
         align-items: center;
         gap: 20px;
@@ -65,10 +64,6 @@
         color: var(--color-tex-blanco);
     }
 
-    p {
-        font-size: 14px;
-        color: var(--color-secundario);
-    }
     .card-icon {
         background-color: var(--color-azul-transparente);
         width: 60px;
@@ -77,7 +72,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        i{
+        i {
             font-size: 30px;
             color: var(--color-azul);
         }
@@ -90,12 +85,11 @@
         object-fit: cover;
     }
 
-    .demo-card { 
+    .demo-card {
         h5 {
             font-size: 20px;
             font-weight: 700;
             letter-spacing: -1px;
-            
         }
 
         p {
@@ -125,8 +119,51 @@
         }
     }
     form {
-        div{
+        div {
             margin-top: 16px;
+        }
+    }
+}
+
+@media (max-width: 900px) {
+    .contactus-subtitle {
+        width: 90%;
+    }
+    .contactus-container {
+        gap: 40px;
+        flex-direction: column-reverse;
+    }
+    .contactus-info {
+        align-items: center;
+    }
+    .contactus-info-text {
+        width: 80%;
+    }
+    .card-info {
+        width: 100%;
+    }
+}
+@media (max-width: 500px) {
+    .contactus {
+        gap: 32px;
+    }
+
+    .contactus-subtitle,
+    .contactus-info-text {
+        text-align: center;
+        width: 90%;
+        font-size: 14px;
+    }
+    .contactus-info-title {
+        font-size: 20px;
+        text-align: center;
+    }
+    .card-info {
+        div {
+            h5,
+            p {
+                font-size: 14px;
+            }
         }
     }
 }

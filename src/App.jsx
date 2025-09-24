@@ -23,14 +23,14 @@ function App() {
         <>
             <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
             <Home />
-            {/* <Why />
+            <Why />
             <Technology />
             <AboutUs />
             <ProfDawson />
             <Testimonial />
             <FAQ />
             <ContactUs />
-            <Footer /> */}
+            <Footer />
         </>
     )
 }
