@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Navbar from './components/Navbar/Navbar.jsx'
 import Home from './components/Home/Home.jsx'
 import Why from './components/why/why.jsx'
@@ -13,18 +13,24 @@ import Footer from './components/Footer/Footer.jsx'
 import './App.css'
 
 function App() {
+    const [darkMode, setDarkMode] = useState(true)
+
+    const toggleDarkMode = () => setDarkMode(!darkMode)
+    useEffect(() => {
+        document.body.className = darkMode ? 'dark-mode' : 'light-mode'
+    }, [darkMode])
     return (
         <>
-            <Navbar />
-            <Home />
-            <Why />
-            <Technology />
-            <AboutUs />
-            <ProfDawson />
-            <Testimonial />
-            <FAQ />
-            <ContactUs />
-            <Footer />
+            <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
+            {/* <Home />
+                <Why />
+                <Technology />
+                <AboutUs />
+                <ProfDawson />
+                <Testimonial />
+                <FAQ />
+                <ContactUs />
+                <Footer /> */}
         </>
     )
 }
