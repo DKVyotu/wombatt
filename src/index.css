@@ -18,10 +18,13 @@ body {
     --color-card-fondo: #0e111606; // observar */
 
     --color-tex-blanco: #ffffff;
+    --color-tex-negro: #002d4f;
     --color-principal: #2693e6;
     --color-secundario: #98a4b3;
     --color-azul: #00bfff;
     --color-azul-transparente: #00bfff1e;
     --color-background: #070c11;
     --color-navdark: rgba(10, 20, 30, 0.7);
+    --color-cardv3-1: rgba(0, 191, 255, 1);
+    --color-cardv3-2: rgba(0, 117, 230, 1)
 }

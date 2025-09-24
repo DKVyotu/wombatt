@@ -45,15 +45,84 @@
         color: var(--color-secundario);
         line-height: 28px;
     }
-    .contactus-info {
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-        gap: 16px;
+}
+
+.contactus-info {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+    
+    .card-info{
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        background-color: #0e111606;
     }
 
-    .contactus-form {
-        height: 100%;
+    h5 {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--color-tex-blanco);
+    }
+
+    p {
+        font-size: 14px;
+        color: var(--color-secundario);
+    }
+    .card-icon {
+        background-color: var(--color-azul-transparente);
+        width: 60px;
+        height: 60px;
+        border-radius: 25%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        i{
+            font-size: 30px;
+            color: var(--color-azul);
+        }
+    }
+
+    .card-img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .demo-card { 
+        h5 {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 24px;
+            color: var(--color-tex-negro);
+        }
+    }
+}
+
+.contactus-form {
+    height: 100%;
+    width: 100%;
+
+    .message-textarea {
+        height: 150px;
+        resize: vertical;
+        max-height: 300px;
+    }
+    .form-btn {
         width: 100%;
+        font-size: 16px;
+        i {
+            margin-left: 8px;
+            font-size: 16px;
+            font-weight: 700;
+        }
     }
 }

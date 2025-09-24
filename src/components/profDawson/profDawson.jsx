@@ -8,7 +8,7 @@ const profDawson = () => {
                 <div className="profDawson-title">
                     "Managing Fatigue: It's about Sleep" - Prof. Dawson
                 </div>
-                <div className="card profDawson-card">
+                <div className="cardv2 profDawson-card">
                     <p>
                         <strong>Fatigue as a result of lack of sleep</strong> plays a major role in our society, and
                         with the increasing pressure from social media, such as binge watching our

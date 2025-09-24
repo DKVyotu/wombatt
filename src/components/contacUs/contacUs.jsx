@@ -20,19 +20,23 @@ const contacUs = () => {
                             AI-powered voice analysis technology in your workplace. Reach out to
                             discover how WOMBATT can protect your workforce.
                         </p>
-                        <div className="card">
-                            <h5>Email:</h5>
-                            <p>info@wombatt.com</p>
+                        <div className="card card-info">
+                            <img className='card-img' src="/public/jean.png" alt="Jean Verhardt" />
+                            <div>
+                                <h5>Jean Verhardt</h5>
+                                <p>CEO and Founder</p>
+                            </div>
                         </div>
-                        <div className="card">
-                            <h5>Phone:</h5>
-                            <p>(123) 456-7890</p>
+                        <div className="card card-info">
+                            <div className='card-icon'>
+                                <i className="bi bi-envelope"></i>
+                            </div>
+                            <div>
+                                <h5>Email Us</h5>
+                                <p>info@wombatt.net</p>
+                            </div>
                         </div>
-                        <div className="card">
-                            <h5>Address:</h5>
-                            <p>123 Wombatt St, Suite 100, Fatigue City, FC 12345</p>
-                        </div>
-                        <div>
+                        <div className="cardv3 demo-card">
                             <h5>Ready for a Demo?</h5>
                             <p>
                                 See WOMBATT-VOZ in action with a personalized demonstration tailored
@@ -41,38 +45,38 @@ const contacUs = () => {
                             <button className="btn-primary">Schedule a Demo</button>
                         </div>
                     </div>
-                    <div className="contactus-form card">
+                    <div className="contactus-form cardv2">
                         <h4>Send Us a Message</h4>
                         <p className="contactus-info-text">
                             Fill out the form below and we'll get back to you within 24 hours.
                         </p>
                         <form action="">
                             <div>
-                                <div>
-                                    <label htmlFor="fullName">Full Name*</label>
-                                    <input type="text" id="fullName" placeholder="Your Full Name" />
-                                </div>
-                                <div>
-                                    <label htmlFor="email">Email*</label>
-                                    <input type="email" id="email" placeholder="Your Email" />
-                                </div>
+                                <label htmlFor="fullName">Full Name*</label>
+                                <input type="text" id="fullName" placeholder="Your Full Name" />
+                            </div>
+                            <div>
+                                <label htmlFor="email">Email*</label>
+                                <input type="email" id="email" placeholder="Your Email" />
                             </div>
                             <div>
                                 <label htmlFor="company">Company Name</label>
-                                <input type="text" id="company" placeholder="Your Company Name" />
+                                <input type="text" id="company" placeholder="Your company name" />
                             </div>
-							<div>
-								<label htmlFor="message">Message*</label>
-                            <textarea
-                                name=""
-                                id=""
-                                cols="30"
-                                rows="10"
-                                placeholder="Message"
-                            ></textarea>
-							</div>
-                            <button type="submit" className="btn-primary ">
+                            <div>
+                                <label htmlFor="message">Message*</label>
+                                <textarea
+                                    className="message-textarea"
+                                    name=""
+                                    id=""
+                                    cols="30"
+                                    rows="10"
+                                    placeholder="Tell us about your safety requirements and how we can help..."
+                                ></textarea>
+                            </div>
+                            <button type="submit" className="btn-primary form-btn">
                                 Send Message
+                                <i class="bi bi-send"></i>
                             </button>
                         </form>
                     </div>

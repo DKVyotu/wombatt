@@ -14,7 +14,7 @@ const aboutUs = () => {
                     </p>
                 </div>
                 <div className="aboutUs-content">
-                    <div className="aboutUs-card card">
+                    <div className="aboutUs-card cardv2">
                         <div className="aboutUs-header">
                             <div className="icon-location">
                                 <i className="bi bi-geo-alt"></i>
