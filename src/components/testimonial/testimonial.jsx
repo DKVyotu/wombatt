@@ -54,11 +54,11 @@ const Testimonial = () => {
                                 {testimonial.quote}
                             </p> {expandedId !== testimonial.id && (
                                 <span onClick={() => setExpandedId(testimonial.id)} >
-                                    Ver más
+                                    See more
                                 </span>
                             )}
                             {expandedId === testimonial.id && ( <span onClick={() => setExpandedId(null)}>
-                                    Ver menos
+                                    See less
                                 </span>
                             )}
                             <hr />

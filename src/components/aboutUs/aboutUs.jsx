@@ -3,7 +3,7 @@ import './aboutUs.css'
 
 const aboutUs = () => {
     return (
-        <section className="section-aboutUs">
+        <section className="section-aboutUs" id="section-aboutUs">
             <div className="content aboutUs ">
                 <div className="aboutUs-info">
                     <h2 className='aboutUs-title'>About Us</h2>
@@ -87,8 +87,7 @@ const aboutUs = () => {
                                 <p>
                                     Launched advanced voice analysis system for fatigue prediction
                                 </p>
-                            </div>
-                            <i class="bi bi-caret-down-fill"></i>
+                            </div> 
                         </div>
                     </div>
                 </div>

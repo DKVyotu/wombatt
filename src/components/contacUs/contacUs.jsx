@@ -3,7 +3,7 @@ import './contacUs.css'
 
 const contacUs = () => {
     return (
-        <section className="section-contactus">
+        <section className="section-contactus" id="section-contactus">
             <div className="content contactus">
                 <h2 className="contactus-title">Contact Us</h2>
                 <p className="contactus-subtitle">
@@ -21,7 +21,7 @@ const contacUs = () => {
                             discover how WOMBATT can protect your workforce.
                         </p>
                         <div className="card card-info">
-                            <img className='card-img' src="/public/jean.png" alt="Jean Verhardt" />
+                            <img className='card-img' src="/jean.png" alt="Jean Verhardt" />
                             <div>
                                 <h5>Jean Verhardt</h5>
                                 <p>CEO and Founder</p>
@@ -42,7 +42,7 @@ const contacUs = () => {
                                 See WOMBATT-VOZ in action with a personalized demonstration tailored
                                 to your industry and safety requirements.
                             </p>
-                            <button className="btn-primary">Schedule a Demo</button>
+                            <a className="btn-primary" href='https://webapp2.wombattvoz.net/' target='_blank' rel="noreferrer">Schedule a Demo</a>
                         </div>
                     </div>
                     <div className="contactus-form cardv2">
@@ -76,7 +76,7 @@ const contacUs = () => {
                             </div>
                             <button type="submit" className="btn-primary form-btn">
                                 Send Message
-                                <i class="bi bi-send"></i>
+                                <i className="bi bi-send"></i>
                             </button>
                         </form>
                     </div>

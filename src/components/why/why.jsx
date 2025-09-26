@@ -4,10 +4,10 @@ import 'bootstrap-icons/font/bootstrap-icons.css'
 
 const why = () => {
     return (
-        <section className="section-why">
+        <section className="section-why" id="section-why">
             <div className="content why">
                 <div className="why-info">
-                    <h2 className="why-title">Why WOMBATT-VOZ?</h2> 
+                    <h2 className="why-title">Why WOMBATT-VOZ?</h2>
                     <h4 className="why-text">
                         The system uses advanced voice analysis technology to predict fatigue up to
                         five hours in advance. By monitoring subtle changes in speech patterns, the
@@ -53,7 +53,16 @@ const why = () => {
                 <div className="why-learn-more">
                     <p>Ready to enhance your workplace safety?</p>
                     <div className="why-space"></div>
-                    <a> Learn More →</a>
+                    <a
+                        onClick={() =>
+                            document
+                                .getElementById('section-product')
+                                .scrollIntoView({ behavior: 'smooth' })
+                        }
+                    >
+                        {' '}
+                        Learn More →
+                    </a>
                 </div>
             </div>
         </section>

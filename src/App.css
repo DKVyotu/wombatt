@@ -70,8 +70,7 @@ body {
     height: fit-content;
     border: none;
     border-radius: 10px;
-    background: #00bfff;
-    background: linear-gradient(120deg, var(--color-cardv3-1) 33%, var(--color-cardv3-2) 99%);
+    background: var(--color-azul); 
     gap: 16px;
     display: flex;
     flex-direction: column;

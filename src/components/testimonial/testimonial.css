@@ -1,5 +1,5 @@
 .section-testimonial {
-    width: 100%; 
+    width: 100%;
     background-color: var(--color-background);
     color: white;
 
@@ -16,6 +16,7 @@
 }
 
 .testimonial-title {
+    color: var(--color-tex-blanco);
     font-size: 36px;
     font-weight: 700;
     text-align: center;
@@ -70,6 +71,7 @@
         text-decoration: underline;
     }
     .testimonial-author {
+        color: var(--color-tex-blanco);
         font-size: 18px;
         font-weight: 600;
     }
@@ -81,7 +83,7 @@
 }
 
 @media (max-width: 800px) {
-    .testimonial-card  {
+    .testimonial-card {
         width: 47%;
     }
     .testimonial-cards-container {
@@ -89,9 +91,9 @@
     }
 }
 @media (max-width: 600px) {
-    .testimonial-card  {
+    .testimonial-card {
         width: 95%;
-    } 
+    }
     .testimonial-title {
         font-size: 28px;
     }

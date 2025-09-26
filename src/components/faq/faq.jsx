@@ -3,7 +3,7 @@ import './faq.css'
 
 const faq = () => {
     return (
-        <section className="section-faq">
+        <section className="section-faq" id="section-faq">
             <div className="content faq">
                 <h2 className='faq-title'>Frequently Asked Questions</h2>
                 <p className='faq-subtitle'>

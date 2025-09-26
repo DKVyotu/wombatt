@@ -61,6 +61,28 @@
     background: rgba(0, 0, 0, 0.5);
     z-index: 200;
 }
+.dark-mode-toggle {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px; 
+}
+.dark-mode-toggle:hover {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background: var(--color-azul);
+    transition: background 1s;
+}
+.dark-mode-toggle:not(:hover) { 
+    transition: background 1s;
+}
+
 
 @media (max-width: 1000px) {
     .nav-options,
@@ -81,8 +103,8 @@
     .nav-drawer {
         position: fixed;
         top: 0;
-        right: -200px;
-        width: 200px;
+        right: -250px;
+        width: 250px;
         height: 100vh;
         border-left: solid 1px rgba(128, 128, 128, 0.241);
         background: var(--color-background);
@@ -93,10 +115,13 @@
 
         gap: 32px;
         padding: 40px 20px;
-        flex-direction: column; 
+        flex-direction: column;
     }
     .nav-drawer.open {
         display: flex;
         right: 0;
+    }
+    .btn-ham {
+        text-align: center;
     }
 }

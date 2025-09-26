@@ -5,6 +5,7 @@ import Why from './components/why/why.jsx'
 import Technology from './components/technology/technology.jsx'
 import AboutUs from './components/aboutUs/aboutUs.jsx'
 import ProfDawson from './components/profDawson/profDawson.jsx'
+import Products from './components/products/products.jsx'
 import Testimonial from './components/testimonial/testimonial.jsx'
 import FAQ from './components/faq/faq.jsx'
 import ContactUs from './components/contacUs/contacUs.jsx'
@@ -27,6 +28,7 @@ function App() {
             <Technology />
             <AboutUs />
             <ProfDawson />
+            <Products />
             <Testimonial />
             <FAQ />
             <ContactUs />

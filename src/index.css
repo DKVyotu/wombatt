@@ -29,7 +29,6 @@
 }
  */
 
- 
 body.dark-mode {
     --color-tex-blanco: #ffffff;
     --color-tex-negro: #002d4f;
@@ -44,8 +43,10 @@ body.dark-mode {
 }
 body.light-mode {
     --color-principal: #2693e6;
-    --color-secundario: #98a4b3;
+    --color-secundario: #52575e;
     --color-azul: #00bfff;
+
+    --color-azul-transparente: #00bfff1e;
     --color-background: #f8fafc;
     --color-navdark: #f8fafc;
     --color-tex-blanco: #000000;
